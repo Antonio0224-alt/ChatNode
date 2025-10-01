@@ -1,5 +1,5 @@
 // Conexión al servidor de socket.io
-var socket = io.connect("http://localhost:4000");
+var socket = io.connect(window.location.origin);
 
 // Referencias a elementos del DOM
 var persona = document.getElementById('persona'),
